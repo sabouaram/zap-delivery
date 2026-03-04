@@ -1,0 +1,51 @@
+storage:
+  db:
+    type: postgresql
+    postgresql:
+      host: 0.0.0.0
+      user: postgres
+      schema: public
+      database: zapdb
+      password: #password here
+      port: 5432
+      tables:
+        accounts: accounts
+        menu_categories: menu_categories
+        menu_items: menu_items
+        order_items: order_items
+        orders: orders
+        restaurants: restaurants
+        fcm: fcm
+        deliveries: deliveries
+        addresses: addresses
+        banners: banners
+        driver_locations: driver_locations
+        order_dispatches: order_dispatches
+
+price-rate-km: 0.25
+max-drivers-distance: 45
+
+admin:
+  token: #admin token here
+  owner-id: 555 #admin minio bucked id
+  fqdn: http://localhost:5173 #
+
+restaurants-radius: 25
+
+session:
+  duration-minutes: 4880
+
+twilio:
+  account_sid:
+  auth_token:
+  whatsapp_from: #whatsapp:+14155238886
+
+minio:
+  access-key: 'minioadmin' #
+  secret-key: 'minioadmin' #
+  region: 'us-east-1'
+  endpoint:
+
+server:
+  type: http
+  listen: 0.0.0.0:8080

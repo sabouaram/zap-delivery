@@ -1,0 +1,55 @@
+name: owner_app
+description: Food Delivery Owner App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  provider: ^6.1.1
+
+  # HTTP & Networking
+  http: ^1.1.2
+
+  pinput: ^3.0.1
+
+  intl_phone_field: ^3.2.0
+
+  # Local Storage
+  shared_preferences: ^2.2.2
+
+  jwt_decode: ^0.3.1
+
+  # Image Handling
+  image_picker: ^1.0.7
+  cached_network_image: ^3.3.1
+
+  # UI
+  google_fonts: ^6.1.0
+
+  # Cupertino Icons
+  cupertino_icons: ^1.0.6
+  intl: ^0.20.2
+  firebase_core: ^3.8.1
+  firebase_messaging: ^15.1.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: 'icon.png'
+  adaptive_icon_background: '#000000'
+  adaptive_icon_foreground: 'icon.png'
+
+flutter:
+  uses-material-design: true
